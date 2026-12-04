@@ -34,12 +34,11 @@ with others.
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
 fonts, including any derivative works, can be bundled, embedded, 
-redistributed and/or sold with any software (see requirement below) 
-providing that any reserved names are not used by derivative works. 
-The fonts and derivatives, however, cannot be released under any other
-type of license. The requirement for fonts to remain under this license
-does not apply to any document created using the fonts or their
-derivatives.
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
 
 DEFINITIONS
 "Font Software" refers to the set of files released by the Copyright
@@ -49,13 +48,13 @@ include source files, build scripts and documentation.
 "Reserved Font Name" refers to any names specified as such after the
 copyright statement(s).
 
-"Original Version" refers to the collection of Font Software components as
-distributed by the Copyright Holder(s).
+"Original Version" refers to the collection of Font Software components
+as distributed by the Copyright Holder(s).
 
 "Modified Version" refers to any derivative made by adding to, deleting,
 or substituting -- in part or in whole -- any of the components of the
-Original Version, or by changing formats of the Font Software to other
-formats.
+Original Version, or by changing formats or by porting the Font Software to
+a new environment.
 
 "Author" refers to any designer, engineer, programmer, technical
 writer or other person who contributed to the Font Software.
@@ -70,8 +69,8 @@ Software, subject to the following conditions:
 in Original or Modified Versions, may be sold by itself.
 
 2) Original or Modified Versions of the Font Software may be bundled,
-redistributed, or sold together with any software, provided that each
-copy contains the above copyright notice and this license. These can be
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
 included either as stand-alone text files, human-readable headers or
 in the appropriate machine-readable metadata fields within text or
 binary files as long as those fields can be easily viewed by the user.
@@ -105,5 +104,5 @@ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
 COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
 INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
-FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE FONT SOFTWARE OR ANYTHING ELSE RELATED TO THE FONT SOFTWARE.
+FROM, OUT OF, OR IN CONNECTION WITH THE USE OR INABILITY TO USE THE
+FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
